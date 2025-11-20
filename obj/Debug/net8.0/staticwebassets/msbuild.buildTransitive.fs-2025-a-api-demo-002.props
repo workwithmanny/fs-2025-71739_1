@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/fs-2025-a-api-demo-002.props" />
+</Project>
